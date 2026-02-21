@@ -15,7 +15,8 @@ https://docs.docker.com/
 https://tuto.grademe.fr/inception/#wordpress  
 https://medium.com/@ssterdev/inception-guide-42-project-part-i-7e3af15eb671  
 https://openclassrooms.com/en/courses/7905646-optimize-your-deployment-with-docker-containers  
-https://www.youtube.com/watch?v=3c-iBn73dDE  
+https://www.youtube.com/watch?v=3c-iBn73dDE 
+https://www.youtube.com/watch?v=9t9Mp0BGnyI 
 
 AI was used to understand Linux commands, deepen knowledge of Linux concepts, obtain debugging techniques relevant to the project and analyze how APK packages and their permission assignments work in Alpine.
 
@@ -36,7 +37,7 @@ Docker is used to isolate each service in its own container, ensuring that the a
 
 - **Containerization**: Each service runs in a separate container for isolation.  
 - **Volumes for persistence**: Databases and uploaded files are stored in Docker volumes.  
-- **Environment variables**: Configurations and secrets are injected via `.env`.  
+- **Environment variables**: Configurations and passwords are injected via `.env`.  
 - **Networks**: Services communicate over a Docker network to avoid exposing internal services directly to the host.  
 
 ---
@@ -66,7 +67,7 @@ VM are a full separate computer on the host and have their own OS, need more res
 | Use case | Sensitive data (passwords, API keys) | General configuration values |
 | Visibility | Not visible in process env by default | Visible to processes and anyone reading `.env` |
 
-**Takeaway:** Use secrets for production sensitive data, environment variables for general configuration and development convenience.
+Secrets are ideal for production sensitive data, environment variables for general configuration and development convenience.
 
 ---
 
@@ -77,9 +78,6 @@ VM are a full separate computer on the host and have their own OS, need more res
 | IP isolation | Containers get private IPs | Containers share host IP |
 | Port mapping | Required to expose services | No port mapping needed |
 | Security | Stronger isolation | Less isolation, risk of conflicts |
-| Use case | Default choice for multi-container apps | Special cases (high-performance network, low-latency apps) |
-
-**Takeaway:** Use Docker bridge networks for most applications; host networking is only necessary when performance outweighs isolation.
 
 ---
 
@@ -92,4 +90,4 @@ VM are a full separate computer on the host and have their own OS, need more res
 | Backup & migration | Easy to backup | Needs manual management |
 | Use case | Persistent data like databases | Development (code mounting) |
 
-**Takeaway:** Use volumes for app data that should persist independently from the host. Use bind mounts for local development and live editing of code.
+Volumes are ideal for app data that should persist independently from the host. Bind mounts for local development and live editing of code.

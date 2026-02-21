@@ -12,9 +12,6 @@ Make sure the following tools are installed on your machine:
 - **Docker Compose** (v2, bundled with Docker Desktop)
 - **Make** ≥ 4.x
 - **Git**
-- *(Optional but recommended)*  
-  - `bash`
-  - `curl`
 
 Verify installation:
 
@@ -57,4 +54,3 @@ docker volume inspect <container>
 docker exec -t <container> <programm/command>
 docker compose down -v
 docker system df
-
