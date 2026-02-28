@@ -3,6 +3,7 @@
 set -e
 
 if [ ! -e /etc/.firstrun ]; then
+	echo "First run"
 	wget https://wordpress.org/wordpress-6.8.3.tar.gz
 	tar -xzf wordpress-6.8.3.tar.gz
 	rm wordpress-6.8.3.tar.gz
@@ -12,6 +13,7 @@ if [ ! -e /etc/.firstrun ]; then
 fi
 
 if [ ! -e .firstmount ]; then
+	echo "First mount"
 	mariadb-admin ping --protocol=tcp --host=mariadb -u "$MYSQL_USER" --password="$MYSQL_PW" --wait >/dev/null 2>/dev/null
 
 	echo "Configuring Wordpress..."

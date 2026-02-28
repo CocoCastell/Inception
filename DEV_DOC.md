@@ -54,3 +54,5 @@ docker volume inspect <container>
 docker exec -t <container> <programm/command>
 docker compose down -v
 docker system df
+
+The data of wordpress pages and the database can be find in ../data

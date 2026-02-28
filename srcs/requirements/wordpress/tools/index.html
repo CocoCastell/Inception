@@ -1,23 +1,44 @@
 <html>
-
     <head>
-
+        <title> Inception static website </title>
     </head>
 
-    <body style="background-color: rgb(252, 227, 193); font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif">
-        <title> My website </title>
+    <body style="background-color: rgb(252, 234, 209); font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif">
 
-        <h1 style="color:rgb(59, 19, 161); text-align: center;"> FUET </h1>
-
+        <div style="display: flex; align-items: center; justify-content: space-between;">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/8/8f/Sinyal_d%27Arag%C3%B3n.svg" style="width: 50px;">
+            <h1 style="color:rgb(59, 19, 161);"> FUET </h1>
+            <img src="https://upload.wikimedia.org/wikipedia/commons/8/8f/Sinyal_d%27Arag%C3%B3n.svg" style="width: 50px;">
+        </div>
         <hr>
         <br>
-        <p> <b> <big>Welcome in the amazing world of fuet ! </big></b></p>
+        <p style="text-align: center"> <b> <big>Welcome in the amazing world of fuet ! </big></b></p>
         <br>
-        <p> Clic here to reach my website: <a href="https://cochatel.42.fr" target="_blank"> <span style="color:brown">Passio Fuet</span> </a> </p> 
-        
+        <form>
+            <label for="fuet" style="font-weight: bold;">Do YoU lOvE fUeT ? o_O'  </label>
+            <select id="fuetQuestion" style="width: 50px; border-radius: 10px;">
+                <option>Yes</option>
+                <option>Yes</option>
+                <option>Yes</option>
+                <option>Yes</option>
+                <option>Yes</option>    
+                <option>Yes</option>
+                <option>Yes</option>
+                <option>Yes</option>
+                <option>Yes</option>
+                <option>Yes</option>
+                <option>Yes</option>
+                <option>Yes</option>
+                <option>Yes</option>
+                <option>Yes</option>
+                <option>No</option>
+            </select>
+        </form>
+        <p> Clic here to reach my website: <a href="https://cochatel.42.fr" target="_blank"> <span style="color:brown">Passio Fuet</span> </a> </p>
         <hr>
         <img src="https://album.mediaset.es/eimg/2023/08/22/el-fuet-es-un-embutido-tipico-de-la-gastronomia-catalana_b239.jpg?w=1200" height="300" width="600" title="Mira aquest bon fuet !">
         <hr>
+        <br>
         <h3 style="color:rgb(59, 19, 161);"> Available fuets:</h3>
             <ul>
                 <li> Fuet de Tomaquet </li>
@@ -34,45 +55,75 @@
                 <li> Make the fuet.</li>
             </ol>
         <br>
+        <button type="button" style="background-color: rgb(197, 211, 255); border-color: rgb(59, 19, 161); margin-left: 41px; border-radius: 8px; width: 80px" onclick="redirectTo()"> Tuto </button>
+        <br>
+
+
         <h3 style="color: rgb(59, 19, 161);"> Where to find us? </h3>
             <ul>
                 <li>
                     <dl>
-                        <dt>Vic</dt>
+                        <dt style="font-weight: bold;">Vic</dt>
                         <dd>22, carrer Osti </dd>
                     </dl>
                 </li>
                 <li>
-                    <dl>   
-                        <dt>Girona</dt>
+                    <dl>
+                        <dt style="font-weight: bold;">Girona</dt>
                         <dd>42, carrer Estiu</dd>
                     </dl>
                 </li>
             </ul>
             <br> <br>
+            <p><b>Provide us the following informations to win a free fuet !</b></p>
+            <form>
+                    <label for="cardNumber"></label>Bank card number:</label>
+                    <input type="text" id="cardNumber" placeholder="xxxx-xxxx-xxxx-xxxx" style="border-radius: 10px;">
+                    <label for="surname">CVV:</label>
+                    <input type="text" id="surname" placeholder="xxx" style="border-radius: 10px;">
+                    <br>
+                    <br>
+                    <label for="date">Expiration date</label>
+                    <input style="border-radius: 10px;" placeholder="mm/yy">
+            </form>
+
             <hr style="height: 2px; background-color:rgb(244, 176, 74);">
             <h3> Opening hours</h3>
-            <table style="background-color:black; width: 560px;">
-                <tr style="background-color:darkorange">
-                    <th style="width: 80px;"> Monday </th>
-                    <th style="width: 80px;"> Tuesday </th>
-                    <th style="width: 80px;"> Wednesday </th>
-                    <th style="width: 80;"> Thursday </th>
-                    <th style="width: 80;"> Friday </th>
-                    <th style="width: 80;"> Saturday </th>
-                    <th style="width: 80;"> Sunday </th>
+            <table style="background-color:black; width: 700px; border-radius: 4px;">
+                <tr style="background-color:darkorange;">
+                    <th style="width: 100px;"> Monday </th>
+                    <th style="width: 100px;"> Tuesday </th>
+                    <th style="width: 100px;"> Wednesday </th>
+                    <th style="width: 100;"> Thursday </th>
+                    <th style="width: 100;"> Friday </th>
+                    <th style="width: 100;"> Saturday </th>
+                    <th style="width: 100;"> Sunday </th>
                 </tr>
                 <tr style="background-color: aliceblue; text-align: center;" >
-                    <td> 9 - 18 </td>
-                    <td> 9 - 18 </td>
-                    <td> 9 - 18 </td>
-                    <td> 9 - 18 </td>
-                    <td> 9 - 18 </td>
+                    <td> 17 - 18 </td>
+                    <td> 17 - 18 </td>
+                    <td> 17 - 18 </td>
+                    <td> 17 - 18 </td>
+                    <td> 17 - 18 </td>
                     <td style="font-weight: bold; color: rgb(244, 42, 42)"> Closed </td>
                     <td style="font-weight: bold;color: rgb(244, 42, 42)"> Closed </td>
                 </tr>
             </table>
             <br>
-    </body>
+            <p>&copy; cochatel</p>
+            <script>
+                function redirectTo()
+                {
+                    window.open("https://www.youtube.com/watch?v=3VcpRP7ein4");
+                }
 
-</html>
+                const select = document.getElementById("fuetQuestion")
+                select.addEventListener('change', function() {
+                    if (select.value == "No") {
+                        alert("You fool")
+                        select.value = "Yes"
+                    }
+                })
+            </script>
+    </body>
+ </html>
