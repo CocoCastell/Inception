@@ -9,7 +9,9 @@ all:
 	docker compose -f $(COMPOSE_FILE) build
 	docker compose -f $(COMPOSE_FILE) up -d
 
-down:
+clean:
 	docker compose -f $(COMPOSE_FILE) down 
 
-re: down all
+fclean: clean
+
+re: clean all
