@@ -44,6 +44,7 @@ if [ ! -e .firstmount ]; then
 	 } 	> wordpress/wp-config.php
 
 	cp /tmp/index.html wordpress/
+	rm /tmp/index.html
 
 	php84 /usr/local/bin/wp core install --allow-root \
         	--path="/var/www/wordpress" \
@@ -52,15 +53,15 @@ if [ ! -e .firstmount ]; then
 		--title="$WEB_PAGE" \
 	 	--admin_user="$WP_ADMIN" \
 	 	--admin_password="$WP_ADMIN_PW" \
-	 	--admin_email="$WP_EMAIL"
+	 	--admin_email="$WP_ADMIN_EMAIL"
 
-	php84 /usr/local/bin/wp user create $WP_USER $WP_EMAIL \
-		--role=subscriber \
-   		--user_pass=$WP_USER_PW\
-    		--allow-root
+	php84 /usr/local/bin/wp user create "$WP_USER" "$WP_USER_EMAIL" \
+	    --role=subscriber \
+	    --user_pass="$WP_USER_PW" \
+	    --path="/var/www/wordpress" \
+	    --allow-root || true
 
 	touch .firstmount
 fi
 
-rm /tmp/index.html
 exec /usr/sbin/php-fpm84 -F

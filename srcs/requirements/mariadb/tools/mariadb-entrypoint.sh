@@ -9,6 +9,7 @@ if [ ! -d /var/lib/mysql/mysql ]; then
 		echo "CREATE DATABASE $WP_DB;"
 		echo "CREATE USER '$MYSQL_USER'@'%' IDENTIFIED BY '$MYSQL_PW';"
 		echo "GRANT ALL PRIVILEGES ON $WP_DB.* TO '$MYSQL_USER'@'%';"
+		echo "DELETE FROM mysql.user WHERE User='';"
 		echo "FLUSH PRIVILEGES;"
 	}	> $DB_CONF_FILE
 	mariadb-install-db --user=mysql
